@@ -6,9 +6,13 @@ zhoukai3
 =======
 zhoukai_master
 zhoukai_k
+<<<<<<< HEAD
 
 kkkkkkkkkkkkkkkkkkkkkkkkkk
 kkkkkkkkkkkkkkkkkkkkkkkk
 
+=======
+
+>>>>>>> master
 
 
